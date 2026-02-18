@@ -1,0 +1,3 @@
+/home/ristig1528/workarea/github_repos/rest_api_microservice/test_package/build/gcc-13-x86_64-gnu17-release/CMakeFiles/example.dir
+/home/ristig1528/workarea/github_repos/rest_api_microservice/test_package/build/gcc-13-x86_64-gnu17-release/CMakeFiles/edit_cache.dir
+/home/ristig1528/workarea/github_repos/rest_api_microservice/test_package/build/gcc-13-x86_64-gnu17-release/CMakeFiles/rebuild_cache.dir

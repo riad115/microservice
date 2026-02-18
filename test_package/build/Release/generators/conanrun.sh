@@ -1,0 +1,1 @@
+. "/home/ristig1528/workarea/github_repos/rest_api_microservice/test_package/build/Release/generators/conanrunenv-release-x86_64.sh"
